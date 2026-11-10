@@ -1,6 +1,6 @@
 <h1 align="center">Fondo Adam</h1>
 
-<p align="center"><b>Full-stack web & mobile engineer in Kenya. I build products people pay for: fintech, payments, SaaS and marketplaces.</b></p>
+<p align="center"><b>Full-stack web & mobile engineer. I build products people pay for: fintech, payments, SaaS and marketplaces.</b></p>
 
 <p align="center">
 <a href="mailto:fondoadam@f8ware.com"><img src="https://img.shields.io/badge/Hire_me-fondoadam%40f8ware.com-0A0A0A?style=for-the-badge" alt="Email"></a>
