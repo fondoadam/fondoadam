@@ -5,6 +5,7 @@
 <p align="center">
 <a href="mailto:fondoadam@f8ware.com"><img src="https://img.shields.io/badge/Hire_me-fondoadam%40f8ware.com-0A0A0A?style=for-the-badge" alt="Email"></a>
 <a href="https://fondoadam.f8ware.com"><img src="https://img.shields.io/badge/Portfolio-Visit-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.tradefiti.com"><img src="https://img.shields.io/badge/TradeFiti-tradefiti.com-6C3CE9?style=for-the-badge&logo=vercel&logoColor=white" alt="TradeFiti"></a>
 </p>
 
 ## What I do
@@ -84,6 +85,51 @@ All live. Click any screenshot to try it.
 - **[PadSafe Africa](https://f8periodpowerprogress.vercel.app)**: A dignified, scalable answer to period poverty.
 - **[f8 favicons](https://f8icons.vercel.app)**: Icon and favicon generator for the f8 product family.
 - **[Neno Sacco Courier](https://neno-sacco-courier.vercel.app)**: Courier and parcel management system for a transport SACCO.
+
+## Client & studio work — [TradeFiti](https://www.tradefiti.com)
+
+Built with [TradeFiti](https://github.com/TradeFiti). All live — click any screenshot to try it. Client code is private; happy to walk through it on a call.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://buntu.space"><img src="assets/buntu.png" alt="Buntu" width="100%"></a>
+
+**[Buntu](https://buntu.space)**: Find your people, share what you know, grow together. One home for your club, network or chama: members, events, conversations, paid membership and everything your group knows.<br>
+<sub>Expo · React Native · HeroUI Native · Convex · Clerk</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://expo360.space"><img src="assets/expo360.png" alt="Expo360" width="100%"></a>
+
+**[Expo360](https://expo360.space)**: Meet the right people. Keep the connection. Your card, your plan and your contacts for every expo — share only what you choose, and keep the connections after the doors close.<br>
+<sub>Expo · Web / iOS / Android · Convex</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://rotaryclubs.vercel.app"><img src="assets/rotary.png" alt="Rotary" width="100%"></a>
+
+**[Rotary](https://rotaryclubs.vercel.app)**: Rotary Club of Syokimau, on a multi-club platform that helps every Rotary club get online — members, events and news.<br>
+<sub>Also: <a href="https://rcs-pro-max.vercel.app">RCS Pro Max</a> · <a href="https://rotaryprev.vercel.app">Rotary Syokimau</a> · <a href="https://pledger-five.vercel.app">Pledger — District 9216</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.tradefiti.com"><img src="assets/tradefiti.png" alt="TradeFiti" width="100%"></a>
+
+**[TradeFiti](https://www.tradefiti.com)**: Trade smarter. Grow together. The studio behind Buntu, Expo360 and Rotary, and the client platforms below.<br>
+<sub>Next.js · React · Convex · Expo</sub>
+</td>
+</tr>
+</table>
+
+**More TradeFiti work**
+
+- **[Pledger](https://pledger-five.vercel.app)**: Gamified pledging and fundraising for Rotary District 9216 — live giving progress by area and club, against the district goal.
+- **[CertyPay](https://certypay.vercel.app)**: Collect, track and reconcile every payment — event tickets, chama contributions and business payments.
+- **[KweliVote](https://kweli-vote.vercel.app)**: Elections your organization can trust — anonymous voting with real-time results.
+- **[MedPrice](https://medprice-ten.vercel.app)**: Medicine price and tender intelligence — search a product, see prices from every source.
+- **[Homesearch](https://homesearch-demo.vercel.app)**: Property to buy and rent in Kenya, from verified agents. No viewing fees, ever.
+- **[Kesipro](https://kesipro.vercel.app)**: Law firm app.
+- **[Moran Pharmacy](https://moranpharmacy-bileonaires-projects.vercel.app)**: Online pharmacy storefront and dashboard for Moran Pharmacy, Kilimani.
 
 ## Stack
 
