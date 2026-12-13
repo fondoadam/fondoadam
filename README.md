@@ -108,8 +108,70 @@ Built with [TradeFiti](https://github.com/TradeFiti). All live — click any scr
 - **[Kesipro](https://kesipro.vercel.app)**: Law firm app.
 - **[Moran Pharmacy](https://moranpharmacy-bileonaires-projects.vercel.app)**: Online pharmacy storefront and dashboard for Moran Pharmacy, Kilimani.
 
-## Stack
+## TradeFiti — December 2026
 
+Projects shipped this month through the TradeFiti studio.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://rotary-plays.vercel.app"><img src="assets/rotary-plays.png" alt="Rotary Plays" width="100%"></a>
+
+**[Rotary Plays](https://rotary-plays.vercel.app)**: Web-based theatrical content management for cast access and scene iteration.<br>
+<sub>Rotary Plays Platform</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://athletiki.vercel.app"><img src="assets/legendo.png" alt="Legendo" width="100%"></a>
+
+**[Legendo](https://athletiki.vercel.app)**: —<br>
+<sub>Legendo</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://rotaryclubs.vercel.app"><img src="assets/rotaryclubs.png" alt="Rotary Clubs" width="100%"></a>
+
+**[Rotary Clubs](https://rotaryclubs.vercel.app)**: —<br>
+<sub>Rotary Clubs</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://aura-template-library.vercel.app"><img src="assets/aura-template-library.png" alt="Aura Template Library" width="100%"></a>
+
+**[Aura Template Library](https://aura-template-library.vercel.app)**: Private library of authorized Aura HTML template exports with protected previews.<br>
+<sub>Aura Template Library</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://certitude-consultancy.vercel.app"><img src="assets/certitude-consultancy.png" alt="Certitude Consultancy" width="100%"></a>
+
+**[Certitude Consultancy](https://certitude-consultancy.vercel.app)**: —<br>
+<sub>Certitude Consultancy</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://certitude-showcase.vercel.app"><img src="assets/certitude-showcase.png" alt="Certitude Showcase" width="100%"></a>
+
+**[Certitude Showcase](https://certitude-showcase.vercel.app)**: Consultancy offerings, Google Business Profile & reviews, products and template library.<br>
+<sub>Certitude Showcase</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://eltrich-prime-app.vercel.app"><img src="assets/eltrich-prime-app.png" alt="Eltrich Prime" width="100%"></a>
+
+**[Eltrich Prime](https://eltrich-prime-app.vercel.app)**: The last bullet of Eltrich Prime.<br>
+<sub>Eltrich Prime App</sub>
+</td>
+<td width="50%" valign="top">
+**aspirantos**: Private TradeFiti project.<br>
+<sub>aspirantos</sub>
+</td>
+</tr>
+</table>
+
+Also shipped this month: **autherise-suite**, **dotagents**, **edgefiti-v3**, **Edgefiti-v4**, **the-chimbuko-template**, **gavel** and **fiti-ai-studio** (client code is private; happy to walk through it on a call).
+
+## Stack
 ![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB)
